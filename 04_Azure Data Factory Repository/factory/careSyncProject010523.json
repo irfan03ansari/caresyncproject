@@ -1,0 +1,16 @@
+{
+	"name": "careSyncProject010523",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "d24a93a4-990a-4671-ac8b-80582b734e47",
+		"tenantId": "5db4b3f4-61ea-45c7-8572-d40ab0fca7a9"
+	}
+}
