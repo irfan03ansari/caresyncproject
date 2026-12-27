@@ -4,19 +4,19 @@
 		"annotations": [],
 		"type": "AzureSqlDatabase",
 		"typeProperties": {
-			"server": "caresync-server.database.windows.net",
-			"database": "sql-db-caresync",
+			"server": "care-sync-db-server.database.windows.net",
+			"database": "care-sync-db",
 			"encrypt": "mandatory",
 			"trustServerCertificate": false,
 			"authenticationType": "SQL",
-			"userName": "databeli",
+			"userName": "caresync",
 			"password": {
 				"type": "AzureKeyVaultSecret",
 				"store": {
 					"referenceName": "LS_AzureKeyVault",
 					"type": "LinkedServiceReference"
 				},
-				"secretName": "metadata-db-password"
+				"secretName": "AzureSqlDbPassword"
 			}
 		}
 	}
